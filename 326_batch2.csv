@@ -1,0 +1,82 @@
+#,Category,Type,Item,DSO ID(s)
+1,Customer Service,CSALT,Tooling Infrastructure,"CSSaffronOWENListenerDUB, CSSaffronOWENListenerIAD, CSSaffronOWENListenerPDX"
+2,Customer Service,HMD,Data Support,"CSHMDPollResponsesEU, CSHMDPollResponsesFE, CSHMDPollResponsesNA"
+3,DirectFulfillment,Infra&Security,DFInvoiceDataDeletion,"DFInvoiceEU, DFInvoiceFE, DFInvoiceNA"
+4,Finance Automation,Payee Management,PayeeServiceDataArchival,PayeeService
+5,IT Dev,New Ad Products,DadetKAPODataDeletion,KAPOPseudonymous
+6,Marketplace,Merch - Catalog,ContentReview,MerchCatalogMerchReviewService
+7,Marketplace,Merch by Amazon - Business&Custom Experience,MerchCustomizationService,MerchBCX
+8,Payments,Amazon Pay Balance,Core-Services,AmazonPayIndia
+9,Payments,Authorizations,PayStation Authorizations,"RefundingSourceAuthorityEU, RefundingSourceAuthorityNA"
+10,Payments,Business Operations,Indy - Unknown Charge Insight,PAETransactionInsightService
+11,Payments,Foreign Exchange,Project Ness -Tech,APCDOPrivacy
+12,Payments,Issuance,CACBCC,"MbnaCaCbccInstallmentsEligibility, MbnaCaCbccInstallmentsFulfillment, MbnaCaCbccInstallmentsTransactionReconciliation"
+13,Payments,Issuance,COCO-GDPR,AppCoco
+14,Payments,Issuance,COCO-LOCO,CustomerPreferenceManagementService
+15,Payments,Issuance,FORCE,"APPForceEU, APPForceNA"
+16,Payments,Maple - AutoCuts,Batch Framework and Jobs,"MaplePaymentsEU, MaplePaymentsFE, MaplePaymentsNA"
+17,Payments,Merchant Integration & Acceptance (MIA),IN-MIA-ONLINE,LPAKuberPaymentService
+18,Payments,PAE Engineering,Data Cluster,PaeeRedshiftv2
+19,Payments,Partner-Bizum,Dev,BizumPMAPluginService
+20,Payments,Partner-Venmo,Dev,VenmoPMAPluginService
+21,Payments,Payment Products,Worldwide Instalments,"GILEngineEU, TechSpecHosting"
+22,Payments,Privacy,Wallet Deletion,pars-wallet
+23,Payments,Product,BancomatPay,BancomatPMAPluginService
+24,Payments,Product,Bancontact,StripeRedirectProcessor
+25,Payments,Product,Blik,BlikPaymentInstruments
+26,Payments,Product,CBCC-Instalment,"CBCCRewardsSharingService, DECBCCInstalmentsPartnerIntegration, DEPrimeStatusSharing, JPCBCCPrimeStatusSharing, UKCreditPrimeSharing"
+27,Payments,Product,CBCC-acquisition,"JPCBCCRA, PhoneAuthenticationService"
+28,Payments,Product,CVSPayStationPluginService,CVSPayStationPlugin
+29,Payments,Product,DigitalWallet,DigitalWalletPMAPluginServiceSandfire
+30,Payments,Product,External Tokenization,ExternalTokenizationDatasetId
+31,Payments,Product,GlobalInstallmentLendingWarriors - FRITES,GlobalInstallmentLending
+32,Payments,Product,Payments-Fiat,"PayAgentPaymentMethodEU, PayAgentPaymentMethodNA, PayAgentPurchaseHistoryEU, PayAgentPurchaseHistoryNA, PayerAuthorityServicePayerNA"
+33,Payments,Product,RecurringPaymentSourcesAuthority,"RecurringPaymentSourceEU, RecurringPaymentSourceFE"
+34,Payments,Product,WW GIL Enablement,GILPMAPluginService
+35,Payments,Service,AWSS,AmazonWalletStorageService
+36,Payments,Service,AmazonCreditLine,GILEngineFE
+37,Payments,Service,Authentication Source Authority,"AuthenticationSourceAuthority, AuthenticationSourceAuthorityFE, AuthenticationSourceAuthorityNA"
+38,Payments,Service,BGC,"BGCServiceFE, BGCTechEU, BGCTechNA, GiftCardsServiceEU, GiftCardsServiceFE, GiftCardsServiceNA"
+39,Payments,Service,BackupPaymentMethod,"BackupPaymentMethodEU, BackupPaymentMethodFE, BackupPaymentMethodNA"
+40,Payments,Service,BalanceService,"BalanceServiceEU, BalanceServiceFE, BalanceServiceNA"
+41,Payments,Service,BankConnect,AmazonBankConnect
+42,Payments,Service,BankPay,BankPayPMAPlugin
+43,Payments,Service,ChargeAuthorityService,"PayStationChargeAuthorityServiceEU, PayStationChargeAuthorityServiceFE, PayStationChargeAuthorityServiceNA"
+44,Payments,Service,Checkout-Resiliency,"CheckoutResiliencyPaymentsDUB, CheckoutResiliencyPaymentsFE, CheckoutResiliencyPaymentsFRA, CheckoutResiliencyPaymentsNA, CheckoutResiliencyPaymentsZAZ"
+45,Payments,Service,CreditWebsite - PLCC - ECM,AvengersNovaUppls
+46,Payments,Service,DelegatedAuthorizationService,DelegatedAuthorizationService
+47,Payments,Service,EncumbranceSourceAuthority,EncumbranceSourceAuthority
+48,Payments,Service,FinancialAccountAuthority,"FinancialAccountApplicationFE, FinancialAccountApplicationNA, FinancialAccountFE, FinancialAccountNA"
+49,Payments,Service,FundingSource,"FundingSourceAuthorityEU, FundingSourceAuthorityFE, FundingSourceAuthorityNA"
+50,Payments,Service,FxEligibilityService,"accb-dpr-eu, accb-dpr-fe, accb-dpr-na"
+51,Payments,Service,GCCDS,"GCCDSDataDeletionEU, GCCDSDataDeletionFE, GCCDSDataDeletionNA"
+52,Payments,Service,GCCustomizationService,"GCCustomizationDeletionEU, GCCustomizationDeletionFE, GCCustomizationDeletionNA"
+53,Payments,Service,GCEnrichment,"GCCoreDataDeletionEU, GCCoreDataDeletionFE, GCCoreDataDeletionNA"
+54,Payments,Service,GCFNv3,"GCFNv3EU, GCFNv3FE, GCFNv3NA"
+55,Payments,Service,GCLCMService,"GCLifeCycleManagementServiceEU, GCLifeCycleManagementServiceFE, GCLifeCycleManagementServiceNA"
+56,Payments,Service,HOPS,"PaymentTransaction, PaymentTransactionFE, PaymentTransactionNA"
+57,Payments,Service,IPL,FPSReporterService
+58,Payments,Service,InvoicingPaymentMethodService,invoicing-payment-method
+59,Payments,Service,Issuance - SWP,"LoyaltyTrackerServiceNA, PEARSEU, PEARSFE, PEARSNA, RewardsAccountEligibilityServiceEU, RewardsAccountEligibilityServiceFE, RewardsAccountEligibilityServiceNA, RewardsAccountInstrumentServiceEU, RewardsAccountInstrumentServiceFE, RewardsAccountInstrumentServiceNA"
+60,Payments,Service,OfferParticipationEvaluatorService,OfferParticipationEvaluatorService
+61,Payments,Service,PALM Toolkit,"APPDataIncubatorService, APPPalmServiceEU, APPPalmServiceFE, APPPalmServiceNA"
+62,Payments,Service,Payment Preferences,"PaymentPreferenceEU, PaymentPreferenceFE, PaymentPreferenceNA"
+63,Payments,Service,PaymentContractDefinitionService,"PaymentContractEU, PaymentContractFE, PaymentContractNA"
+64,Payments,Service,PaymentMethodCharge,"PaymentMethodChargeAuthorityEU, PaymentMethodChargeAuthorityNA"
+65,Payments,Service,PaymentOfferService,"UnifiedFinancingOffersEU, UnifiedFinancingOffersNA"
+66,Payments,Service,Post-Settlement,"PostSettlementServiceEU, PostSettlementServiceNA"
+67,Payments,Service,PreGeneratedCardService,"PreGeneratedCardServiceEU, PreGeneratedCardServiceFE, PreGeneratedCardServiceNA"
+68,Payments,Service,Recurring Payment Source,RecurringPaymentSourceNA
+69,Payments,Service,Standin,"StandInPaymentProcessingServiceEU, StandInPaymentProcessingServiceFE, StandInPaymentProcessingServiceNA"
+70,Payments,Service,StatementAuthorityService,StatementAuthorityService
+71,Payments,Service,jp-paidy-invoicing,JpPaidyPmaFE
+72,Payments,Services,Diamond,"IncentiveFulfillmentServiceEU, IncentiveFulfillmentServiceFE, IncentiveFulfillmentServiceNA"
+73,Payments,Services,PayStationRefundAuthorityService,"PayStationRefundAuthorityServiceEU, PayStationRefundAuthorityServiceFE, PaymentMethodRefundAuthorityServiceEU, PaymentMethodRefundAuthorityServiceFE, PaymentMethodRefundAuthorityServiceNA"
+74,Payments,Services,Payments MLS,"PiMLCozcoGdpr, PiMLPisrGdpr"
+75,Payments,Services,UPMA,"UpmaRestServiceApexEU, UpmaRestServiceApexJP, UpmaRestServiceApexNA"
+76,Payments,Services,UPMA-Legacy,"UpmaServiceApexEU, UpmaServiceApexJP, UpmaServiceApexNA"
+77,Payments,Services,UPX-Engage,"PaymentPersonalizationPMAPluginServiceEU, PaymentPersonalizationPMAPluginServiceNA"
+78,Payments,Services,WalletBackfillService,WalletBackfillService
+79,Payments,UPI,Unicorns,UpiPaymentMethod
+80,Payments,Verifications,PayStation Verifications Dev,"VerificationAuthorityServiceEU, VerificationAuthorityServiceFE, VerificationAuthorityServiceNA"
+81,Transactional Notifications,Platform,Infrastructure,TextTrackService

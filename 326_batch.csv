@@ -1,0 +1,57 @@
+Category,Type,Item,DSO ID(s)
+Customer Service,CSALT,Tooling Infrastructure,"CSSaffronOWENListenerDUB, CSSaffronOWENListenerIAD, CSSaffronOWENListenerPDX"
+Customer Service,HMD,Data Support,"CSHMDPollResponsesEU, CSHMDPollResponsesFE, CSHMDPollResponsesNA"
+DirectFulfillment,Infra&Security,DFInvoiceDataDeletion,"DFInvoiceEU, DFInvoiceFE, DFInvoiceNA"
+Finance Automation,Payee Management,PayeeServiceDataArchival,PayeeService
+IT Dev,New Ad Products,DadetKAPODataDeletion,KAPOPseudonymous
+Marketplace,Merch - Catalog,ContentReview,MerchCatalogMerchReviewService
+Marketplace,Merch by Amazon - Business&Custom Experience,MerchCustomizationService,MerchBCX
+Payments,Amazon Pay Balance,Core-Services,AmazonPayIndia
+Payments,Authorizations,PayStation Authorizations,"RefundingSourceAuthorityEU, RefundingSourceAuthorityNA"
+Payments,Business Operations,Indy - Unknown Charge Insight,PAETransactionInsightService
+Payments,Foreign Exchange,Project Ness -Tech,APCDOPrivacy
+Payments,Issuance,CACBCC,"MbnaCaCbccInstallmentsEligibility, MbnaCaCbccInstallmentsFulfillment, MbnaCaCbccInstallmentsTransactionReconciliation"
+Payments,Issuance,COCO-GDPR,AppCoco
+Payments,Issuance,COCO-LOCO,CustomerPreferenceManagementService
+Payments,Issuance,FORCE,"APPForceEU, APPForceNA"
+Payments,Maple - AutoCuts,Batch Framework and Jobs,"MaplePaymentsEU, MaplePaymentsFE, MaplePaymentsNA"
+Payments,Merchant Integration & Acceptance (MIA),IN-MIA-ONLINE,LPAKuberPaymentService
+Payments,PAE Engineering,Data Cluster,PaeeRedshiftv2
+Payments,Partner-Bizum,Dev,BizumPMAPluginService
+Payments,Partner-Venmo,Dev,VenmoPMAPluginService
+Payments,Payment Products,Worldwide Instalments,"GILEngineEU, TechSpecHosting"
+Payments,Privacy,Wallet Deletion,pars-wallet
+Payments,Product,BancomatPay,BancomatPMAPluginService
+Payments,Product,Bancontact,StripeRedirectProcessor
+Payments,Product,Blik,BlikPaymentInstruments
+Payments,Product,CBCC-Instalment,"CBCCRewardsSharingService, DECBCCInstalmentsPartnerIntegration, DEPrimeStatusSharing, JPCBCCPrimeStatusSharing, UKCreditPrimeSharing"
+Payments,Product,CBCC-acquisition,"JPCBCCRA, PhoneAuthenticationService"
+Payments,Product,CVSPayStationPluginService,CVSPayStationPlugin
+Payments,Product,DigitalWallet,DigitalWalletPMAPluginServiceSandfire
+Payments,Product,External Tokenization,ExternalTokenizationDatasetId
+Payments,Product,GlobalInstallmentLendingWarriors - FRITES,GlobalInstallmentLending
+Payments,Product,Payments-Fiat,"PayAgentPaymentMethodEU, PayAgentPaymentMethodNA, PayAgentPurchaseHistoryEU, PayAgentPurchaseHistoryNA, PayerAuthorityServicePayerNA"
+Payments,Product,RecurringPaymentSourcesAuthority,"RecurringPaymentSourceEU, RecurringPaymentSourceFE"
+Payments,Product,WW GIL Enablement,GILPMAPluginService
+Payments,Service,AWSS,AmazonWalletStorageService
+Payments,Service,AmazonCreditLine,GILEngineFE
+Payments,Service,Authentication Source Authority,"AuthenticationSourceAuthority, AuthenticationSourceAuthorityFE, AuthenticationSourceAuthorityNA"
+Payments,Service,BGC,"BGCServiceFE, BGCTechEU, BGCTechNA, GiftCardsServiceEU, GiftCardsServiceFE, GiftCardsServiceNA"
+Payments,Service,BackupPaymentMethod,"BackupPaymentMethodEU, BackupPaymentMethodFE, BackupPaymentMethodNA"
+Payments,Service,BalanceService,"BalanceServiceEU, BalanceServiceFE, BalanceServiceNA"
+Payments,Service,BankConnect,AmazonBankConnect
+Payments,Service,BankPay,BankPayPMAPlugin
+Payments,Service,ChargeAuthorityService,"PayStationChargeAuthorityServiceEU, PayStationChargeAuthorityServiceFE, PayStationChargeAuthorityServiceNA"
+Payments,Service,Checkout-Resiliency,"CheckoutResiliencyPaymentsDUB, CheckoutResiliencyPaymentsFE, CheckoutResiliencyPaymentsFRA, CheckoutResiliencyPaymentsNA, CheckoutResiliencyPaymentsZAZ"
+Payments,Service,CreditWebsite - PLCC - ECM,AvengersNovaUppls
+Payments,Service,DelegatedAuthorizationService,DelegatedAuthorizationService
+Payments,Service,EncumbranceSourceAuthority,EncumbranceSourceAuthority
+Payments,Service,FinancialAccountAuthority,"FinancialAccountApplicationFE, FinancialAccountApplicationNA, FinancialAccountFE, FinancialAccountNA"
+Payments,Service,FundingSource,"FundingSourceAuthorityEU, FundingSourceAuthorityFE, FundingSourceAuthorityNA"
+Payments,Service,FxEligibilityService,"accb-dpr-eu, accb-dpr-fe, accb-dpr-na"
+Payments,Service,GCCDS,"GCCDSDataDeletionEU, GCCDSDataDeletionFE, GCCDSDataDeletionNA"
+Payments,Service,GCCustomizationService,"GCCustomizationDeletionEU, GCCustomizationDeletionFE, GCCustomizationDeletionNA"
+Payments,Service,GCEnrichment,"GCCoreDataDeletionEU, GCCoreDataDeletionFE, GCCoreDataDeletionNA"
+Payments,Service,GCFNv3,"GCFNv3EU, GCFNv3FE, GCFNv3NA"
+Payments,Service,GCLCMService,"GCLifeCycleManagementServiceEU, GCLifeCycleManagementServiceFE, GCLifeCycleManagementServiceNA"
+Payments,Service,HOPS,Pay

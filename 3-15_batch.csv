@@ -1,0 +1,120 @@
+#,CTI Category,CTI Type,CTI Item,DSO ID(s)
+35,DirectFulfillment,DF Order Fulfillment Service,Infrastructure,"DfOFTDataDeletionServiceEU, DfOFTDataDeletionServiceFE, DfOFTDataDeletionServiceNA"
+36,DirectFulfillment,DF-SODA,Business Intelligence,DFBIDataWarehouse
+37,DirectFulfillment,Infra&Security,DFInvoiceData Deletion,"DFInvoiceEU, DFInvoiceFE, DFInvoiceNA"
+38,DirectFulfillment,Infra&Security,DfOrderPlatformDataDeletion,"DFOrderPlatformEU, DFOrderPlatformFE, DFOrderPlatformNA"
+39,DirectFulfillment,Vendor Excellence,DfPRGDataDeletion,DFPRGDataDeletion
+40,FBA,Cross Border,SEND,"SENDEU, SENDJP, SENDNA"
+41,Fin Tech,Unified Banking,General,FinAutoTouchstone
+42,Finance,Benchmarking,touchstone,touchstone
+43,Finance,PLX,BI,PFBIDataDeletionService
+44,Finance Automation,Payee Management,PayeeService DataArchival,PayeeService
+45,Finance Tech,ATARI,Monopoly,"FinTechAtariFraudConnectionsGraph, FinTechConnectionsGraph"
+46,Fulfillment By Amazon,AGL,Valhalla,"BifrostTitleTransferMimirServiceEU, BifrostTitleTransferMimirServiceNA, FeeContraCogsServiceEU, FeeContraCogsServiceNA"
+47,Fulfillment By Amazon,Autocut,FBACReturnReportService,FBACReturnDataPrivacyService
+48,Fulfillment By Amazon,RemoteAFN,XBFDataDeletion,"XBorderFulfilmentEU, XBorderFulfillmentFE, XBorderFulfillmentNA"
+49,Fulfillment By Amazon,Services,FBACustomsManagementService,FBACustomsManagementService
+50,GIS,Invoicer,Cartorio,"Cartorio, CartorioEU"
+51,GIS,Invoicer,GISSetupManager,"GisSetupManager, GisSetupManagerEU"
+52,GIS,Invoicer,InvoicerConsole,GisInvoicerConsole
+53,GIS,Invoicer,InvoicerFeedProcessor,InvoicerFeedProcessor
+54,GIS,Invoicer,InvoicerHub,InvoicerHub
+55,GIS,Invoicer,InvoicerOperationalStatus,InvoicerOperationalStatus
+56,GIS,Invoicer,InvoicerSellerExperience,"InvoicerSellerCentralExperience, InvoicerSellerCentralExperienceEU"
+57,GIS,Invoicer,InvoicerSettings,InvoicerSettings
+58,GIS,Invoicer,Pagode,"Pagode, PagodeEU"
+59,Gift Cards,Service,GCSentinelService,"GCSentinelServiceEU, GCSentinelServiceFE, GCSentinelServiceNA"
+60,IT Dev,Digital Fraud,MOAT,"MOATServiceEU, MOATServiceFE, MOATServiceNA"
+61,IT Dev,New Products,DadetKAPODataDeletion,KAPOPseudonymous
+62,IT Dev,New Ad Products,Yarra,YarraPseudonymousDSO
+63,IT Dev,Package Hierarchy,AutoCuts,PackageHierarchyScaling
+64,IT Dev,Remediation of Bad Orders,DisputeBusinessService,"RoBOEU, RoBOFE, RoBONA"
+65,IT Dev,Spektr,CCPA-External-AutoCut,SpektrDataDSO
+66,IT Dev,Vine,Data Deletion,"VineVoiceEU, VineVoiceFE, VineVoiceNA"
+67,IdentityServices,AddressService,Sandfire Issue,address-service
+68,IdentityServices,AlierService,Other,AlierAccountLinkingService
+69,IdentityServices,ContactInformationService,Other,"ContactInformationServiceEU, ContactInformationServiceFE, ContactInformationServiceNA"
+70,IdentityServices,FederationService,Sandfire,IdentityServicesFederationService
+71,IdentityServices,HouseholdService,Other,"HouseholdServiceDsoEU, HouseholdServiceDsoFE"
+72,IdentityServices,IVV,DataDeletionCompliance,"IdentityValidationAndVerificationServiceEU, IdentityValidationAndVerificationServiceFE, IdentityValidationAndVerificationServiceNA"
+73,IdentityServices,KavachService,Other,"AuthRSEU, AuthRSFE, AuthRSNA"
+74,IdentityServices,ZenoService,Other,"IdentityConnectedIDExpanderDso, IdentityTemporaryEnricher"
+75,MENA Marketing,Reporting and Data Analytics,Data requirements,MenaFinanceBi
+76,MFN,Fulfillment,Orders,"RigelSilServiceEU, RigelSilServiceFE, RigelSilServiceNA"
+77,Marketplace,B2B-Virt,other,ABSXmpb2bdll
+78,Marketplace,Listing Experience,Redshift Cluster,ListingAnalyticsData
+79,Marketplace,Merch Catalog,ContentReview,MerchCatalogMerchReviewService
+80,Marketplace,Merch by Amazon Business&Custom Experience,MerchCustomizationService,MerchBCX
+81,Marketplace,New Business,Analytics,NBIDataAnalytics
+82,Marketplace,SellerPayments,AccountManagement,"AccountManagementServiceEU, AccountManagementServiceJP, AccountManagementServiceNA"
+83,Marketplace,SellerTrust,MarsStation,"MarsStationEU, MarsStationFE, MarsStationNA"
+84,Outbound Marketing Team,Customer Experience,Preference Service,"CustomerCommunicationExperience, OutboundPreferencesRedshift"
+85,Outbound Messaging,SonarDataPolicyComplianceLambda,Autocut,OutboundNotificationsMobileApps
+86,Payment Service,IDea,Service,InstallmentPayoutTracker
+87,Payment Service,Lydia Workflows,Session Monitoring,LydiaWorkflows
+88,Payments,AIRCube,Others,AIRCubeCoreService
+89,Payments,Amazon Pay Balance,Core-Services de,AmazonPayIndia
+90,Payments,Apay Rewards,Karma,"APayPromotionsAuthorityService, APayPromotionsAuthorityServiceRSS"
+91,Payments,Authorizations,PayStation Authorizations,"RefundingSourceAuthorityEU, RefundingSourceAuthorityNA"
+92,Payments,Business Intelligence,DEP,"CNPayment, DEPBI"
+93,Payments,Business Operations,Indy Unknown Charge Insight,PAETransactionInsightService
+94,Payments,Business Operations,PBO BI ETL,HotwDe
+95,Payments,Business Operations,Payments Exception Workbench,"PEWServiceEU, PEWServiceFE, PEWServiceNA"
+96,Payments,Credit Products,3PCardInstallments,"AffordOfferEligibility (multiple), CardInstallmentEligibilityService"
+97,Payments,Credit Products,ConsumerFinancing,CustomerEmailDatabase
+98,Payments,Credit Products,GlobalIssuanceLending,"GILEngineNA, GlobalInstallmentsLending"
+99,Payments,DEP-DataEngineering,PayProducts,DEPDE
+100,Payments,Data Analytics,CP-BI-India-ABP,B2bpDiceRedshiftCluster
+101,Payments,Data Analytics,PAE-Data-Engineering,"PAEDW, PAEDWRED"
+102,Payments,Data Operations,Data Validation Issue,apd-team
+103,Payments,Digital & Emerging Payments,Food Voucher,FoodVoucherCardPaymentMethodPluginServiceNA
+104,Payments,FPMP,Issue,FinancialProductsMarketplaceServiceNA
+105,Payments,Foreign Exchange,Project Ness Tech,APCDOPrivacy
+106,Payments,GC Data Engineering,Maintenance,GCSandFireDSO
+107,Payments,GiftCard,Store Value Account,"AmazonStoredValueEU, AmazonStoredValueFE, AmazonStoredValueNA"
+108–177,Payments,(various),(various),(various - 70 rows)
+178,Perfect Order Experience,DSPE,PQNcxAggregator,"PQNcxAggregatorEU, PQNcxAggregatorFE, PQNcxAggregatorNA"
+179,PerfectMile,AMZL Finance,Compliance,PerfectMileSabreSandFireDSO
+180,Retail,Amazon Accelerator,PBID,PbAcceleratorServices
+181,Retail,CADE,Platform Issues,CadePlatformDw
+182,Retail,Economic Decision Science,Permissions,EDSSandfireService
+183,Retail,HIT Insights,Autocuts,HitInsightsAcddr
+184,Retail,HighDemandProducts,HighDemandProductWorker,"HighDemandProductsEU, HighDemandProductsFE, HighDemandProductsNA"
+185,Retail,ITES,School Donation,SchoolDonationTeam
+186,Retail,TrafficAnalytics,CustomerEventStateService,CustomerForecastEventStateRodb
+187,Retail Systems,Product Imaging Operations,ImagingCore,StudioOrderService
+188,SCOIPC,Inventory Planning,Inventory Management,AimDECommon
+189,SCOIPC,Workflow,InventoryPlanningWorkflowService,"SourcingExecutionServiceEU, SourcingExecutionServiceFE, SourcingExecutionServiceNA"
+190,SCOS,Data Engineering,Data Privacy,"SCDBEPromiseAnalyticsAdhocRedshiftCluster, SCDEFXMDataWarehouse"
+191,SCOS,SelectionEconomics,SpeedSelection,IPCSpeedSelection
+192,SCOS,Software,FXM,"FXMEU, FXMFE, FXMNA"
+193,SCOS,Topline Forecast,Data Security,ToplineData
+194,SCOT,GSCO,Platform,GSCOAWSAccount
+195,SCOT,Inbound Flow Automation,Carrier Central,"MagicarpServiceEU, MagicarpServiceFE, MagicarpServiceNA"
+196,SCOT,Promise,Insights,"PromiseInsightsDataDeletionServiceEU, PromiseInsightsDataDeletionServiceFE, PromiseInsightsDataDeletionServiceNA"
+197,Seller Central,Conway,Infrastructure,CBLConwayContributorExpander
+198,Seller Central,Manage Your Growth,MYG-Analytics,SolAnalyticsReporting
+199,Seller Central,Notifications,Preferences,PartnerNotificationPreferencesService
+200,Seller Central,RainierNavigationService,Autocut,RainierNavigationService
+201,Seller Central,Seller Forums,Seller Forums,FresnoSandfireIntegration
+202,Seller Central,Tools,Manage Orders Backend,"MerchantOrdersServiceEU, MerchantOrdersServiceFE, MerchantOrdersServiceNA"
+203,Seller Central,Tools,Manage Your Returns,"MFNREMEU, MFNREMFE, MFNREMNA, MerchantReturnDocumentStoreEU, MerchantReturnDocumentStoreFE, MerchantReturnDocumentStoreNA"
+204,Shipping Platform,Locations,GOALS Service,"GOALSDataSetEU, GOALSDataSetNA"
+205,Software,Compliance Platform,CRIS,AlwaysRequestInvoiceDatasetId
+206,Software,Compliance Platform,Invoicing Data Privacy,"TransactionalTaxInvoicingDataSetEU, TransactionalTaxInvoicingDataSetFE, TransactionalTaxInvoicingDataSetNA"
+207,Software,Customer Order Restrictions Technology,Quantity Limit,CustomerQuantityLimitsService
+208,Software,Promotions,BouncebackFulfillmentService,"BounceBackFulfillmentServiceAuditEU/FE/NA, BounceBackFulfillmentServiceEU/FE/NA"
+209,Software,Promotions,Preorder Price Program,"PreorderPriceGuaranteeServiceEU, PreorderPriceGuaranteeServiceFE, PreorderPriceGuaranteeServiceNA"
+210,Software,Promotions,Promotions Execution Data Processor,"PromotionConfigurationManagementEU, PromotionConfigurationManagementFE, PromotionConfigurationManagementNA"
+211,Software,Tax Engine Services,ECM,TaxExemptionManagementServiceDsoId
+212,Software,Tax Engine Services,ElectronService,ElectronServiceTaxConfiguration
+213,Strongbox,Cart,ACDDR,"ordering-cart-eu, ordering-cart-fe, ordering-cart-na"
+214,Transactional Notifications,Platform,Infrastructure,TextTrackService
+215,Transportation,Customer Returns,Autocuts,RFPPersistenceServiceNA
+216,WFM,Digital Engineering Services,WfmPostOrderService,WfmPostOrderServiceDSO
+217,Website,Buyer Seller Messaging,ACPPrivacyServices,BuyerSellerMessaging
+218,Website,Order History Search,Backend,"OrderHistorySearchCA, OrderHistorySearchDE, OrderHistorySearchFR, OrderHistorySearchJP, OrderHistorySearchUK, OrderHistorySearchUS"
+219,Website,ProductBundleServices,RealTimeBundleOrderMonitoring,RealTimeBundleOrders
+220,Website,Search,S2D2,search-data-infrastructure
+221,Website,Software,Strongbox,"ordering-order-history-eu/fe/na, ordering-reversals-eu/fe/na"
+222,retail,Amazon Business Marketing Analytics,Customer Intake,AbdaiRsSbxMktg
